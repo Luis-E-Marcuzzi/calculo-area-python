@@ -1,0 +1,64 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="29.3.6">
+  <diagram name="Página-1" id="7GlF-nFOJteqHlVqEfV-">
+    <mxGraphModel dx="872" dy="473" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ugVopRoO8jYS-nOT17Yv-1" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.flowchart.on-page_reference;" value="" vertex="1">
+          <mxGeometry height="100" width="100" x="350" as="geometry" />
+        </mxCell>
+        <mxCell id="ugVopRoO8jYS-nOT17Yv-2" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
+          <mxGeometry height="90" width="230" x="285" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="ugVopRoO8jYS-nOT17Yv-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#f8cecc;strokeColor=#b85450;" value="" vertex="1">
+          <mxGeometry height="100" width="180" x="310" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="ugVopRoO8jYS-nOT17Yv-5" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.flowchart.on-page_reference;" value="" vertex="1">
+          <mxGeometry height="100" width="100" x="350" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="ugVopRoO8jYS-nOT17Yv-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Inicio" vertex="1">
+          <mxGeometry height="30" width="60" x="370" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="ugVopRoO8jYS-nOT17Yv-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Definir y asignar a la variable area el resultado de π * radio^2" vertex="1">
+          <mxGeometry height="30" width="170" x="315" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="ugVopRoO8jYS-nOT17Yv-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Mostrar mensaje: &quot;Por favor, ingrese el radio del círculo: &quot;" vertex="1">
+          <mxGeometry height="30" width="170" x="310" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="ugVopRoO8jYS-nOT17Yv-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Fin." vertex="1">
+          <mxGeometry height="30" width="60" x="370" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="ugVopRoO8jYS-nOT17Yv-12" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
+          <mxGeometry height="90" width="276.25" x="256.88" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="ugVopRoO8jYS-nOT17Yv-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Mostrar mensaje: &quot;El área del círculo con radio&quot;, radio, &quot;es: &quot;, area" vertex="1">
+          <mxGeometry height="60" width="202.5" x="298.75" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="ugVopRoO8jYS-nOT17Yv-15" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="399.5" y="100" as="sourcePoint" />
+            <mxPoint x="399.5" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ugVopRoO8jYS-nOT17Yv-16" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="ugVopRoO8jYS-nOT17Yv-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="399.5" y="510" as="sourcePoint" />
+            <mxPoint x="399.5" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ugVopRoO8jYS-nOT17Yv-17" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="399.5" y="380" as="sourcePoint" />
+            <mxPoint x="399.5" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ugVopRoO8jYS-nOT17Yv-18" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ugVopRoO8jYS-nOT17Yv-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="399.5" y="230" as="sourcePoint" />
+            <mxPoint x="399.5" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
